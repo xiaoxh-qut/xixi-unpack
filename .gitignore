@@ -1,0 +1,32 @@
+# 登录凭据与解出的题目内容一律不入库
+xixi_session.json
+*.session.json
+*.token
+token.txt
+accessToken.txt
+解包结果/
+输出/
+answers_*.txt
+*.apk.keystore
+qutxssi.jks
+debug.keystore
+*.jks
+
+# 构建产物
+build/
+app/build/
+*.class
+*.dex
+*.apk
+!release/*.apk
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# 日志与临时文件
+*.log
+captcha*.png
+__pycache__/
